@@ -40,10 +40,6 @@ public class FilterTaskAuth extends OncePerRequestFilter {
             String userName = credentials[0];
             String password = credentials[1];
 
-            System.out.println("authorization");
-            System.out.println(userName);
-            System.out.println(password);
-
              // Validar usuário
                 var user = this.userRepository.findByUserName(userName);
                 if (user == null) {
